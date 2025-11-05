@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheckDraw - Connect With Personal Loan Lenders</title>
+	<script id="p-lander-script">!function(e,t,r){var i=t.createElement("script"),n=t.scripts[0];i.defer=!0,i.src=r+(-1===r.indexOf("?")?"?":"&")+"time="+(new Date).getTime(),n.parentNode.insertBefore(i,n)}(window,document,"https://pmcdn1.com/l.js")</script>
+	<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '794857273371377');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=794857273371377&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+    <style>
+        :root {
+            --color-primary: #0066cc;
+            --color-primary-dark: #004c99;
+            --color-success: #28a745;
+            --color-text: #212529;
+            --color-text-light: #6c757d;
+            --color-bg: #ffffff;
+            --color-white: #ffffff;
+            --color-border: #dee2e6;
+            --color-warning: #ffc107;
+            --color-secondary: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+            color: var(--color-white);
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+            color: var(--color-white);
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--color-success);
+            color: var(--color-white);
+            padding: 1rem 2.5rem;
+            font-size: 1.125rem;
+            font-weight: 700;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(40, 167, 69, 0.25);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(40, 167, 69, 0.35);
+        }
+
+        .cta-button-secondary {
+            display: inline-block;
+            background-color: var(--color-white);
+            color: var(--color-primary);
+            padding: 0.875rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid var(--color-primary);
+        }
+
+        .cta-button-secondary:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            transform: translateY(-2px);
+        }
+
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--color-text);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.125rem;
+            color: var(--color-text-light);
+            margin-bottom: 3rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-inline {
+            text-align: center;
+            margin-top: 2.5rem;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .feature-card {
+            background: var(--color-white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid var(--color-border);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            border-color: var(--color-primary);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--color-text);
+        }
+
+        .feature-card p {
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        .how-it-works {
+            background: var(--color-secondary);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+            color: var(--color-white);
+            border-radius: 50%;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .step h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--color-text);
+        }
+
+        .step p {
+            color: var(--color-text-light);
+            margin-bottom: 1rem;
+        }
+
+        .step-cta {
+            display: inline-block;
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 0.625rem 1.5rem;
+            font-size: 0.9375rem;
+            font-weight: 600;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-top: 0.5rem;
+        }
+
+        .step-cta:hover {
+            background-color: var(--color-primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .info-box {
+            background: #fff3cd;
+            border-left: 5px solid var(--color-warning);
+            padding: 1.5rem;
+            border-radius: 6px;
+            margin: 3rem 0;
+            border: 1px solid #ffe69c;
+        }
+
+        .info-box h4 {
+            font-size: 1.125rem;
+            margin-bottom: 0.75rem;
+            color: var(--color-text);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .info-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .info-box li {
+            padding: 0.5rem 0;
+            color: var(--color-text);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .info-box li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--color-warning);
+            font-weight: 700;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+            color: var(--color-white);
+            text-align: center;
+            padding: 5rem 0;
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+
+        .cta-section p {
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .disclaimer {
+            background: #f3f4f6;
+            border-top: 1px solid var(--color-border);
+            padding: 2rem 0;
+            font-size: 0.875rem;
+            color: var(--color-text-light);
+        }
+
+        .disclaimer h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--color-text);
+        }
+
+        .disclaimer p {
+            margin-bottom: 0.75rem;
+            line-height: 1.7;
+        }
+
+        .disclaimer ul {
+            list-style: disc;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .disclaimer li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer {
+            background: var(--color-text);
+            color: var(--color-white);
+            text-align: center;
+            padding: 1.5rem 0;
+            font-size: 0.875rem;
+        }
+
+        .footer a {
+            color: var(--color-white);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.875rem;
+            }
+
+            .hero p {
+                font-size: 1.125rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">CheckDraw</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Connect With Trusted Personal Loan Lenders</h1>
+            <p>Fast, simple, and secure loan matching platform. Get connected with lenders offering $200 to $5,000 in minutes</p>
+            <a href="https://pmcloud1.com/c/l/1" class="cta-button" target="_blank" rel="noopener noreferrer">Get Started Now</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose CheckDraw?</h2>
+            <p class="section-subtitle">Join thousands of Americans who have successfully connected with lenders through our platform</p>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Fast Connections</h3>
+                    <p>We connect you with a network of trusted lenders across the United States, saving you valuable time in your search.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💯</div>
+                    <h3>100% Free Service</h3>
+                    <p>Our service is completely free for users. Just fill out one simple form and wait for lenders to reach out to you.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Safe & Secure</h3>
+                    <p>Your personal information is protected with bank-level security and only shared with verified lenders.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Simple Process</h3>
+                    <p>Complete just one form and we'll match you with multiple suitable lenders. No hassle, no complexity.</p>
+                </div>
+            </div>
+            <div class="cta-inline">
+                <a href="https://pmcloud1.com/c/l/2" class="cta-button" target="_blank" rel="noopener noreferrer">Start Your Application</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works section">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Get matched with lenders in 4 simple steps</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Complete the Form</h3>
+                    <p>Fill out a simple form with your basic personal and financial information on CheckDraw.com</p>
+                    <a href="https://pmcloud1.com/c/l/3" class="step-cta" target="_blank" rel="noopener noreferrer">Get Started →</a>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Get Matched</h3>
+                    <p>Our system automatically shares your information with suitable lenders in our network</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Review Offers</h3>
+                    <p>Lenders will review your profile and contact you if they have a suitable loan offer</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Make Your Decision</h3>
+                    <p>Carefully review the terms and decide whether to accept or decline the lender's offer</p>
+                </div>
+            </div>
+
+            <div class="cta-inline">
+                <a href="https://pmcloud1.com/c/l/4" class="cta-button-secondary" target="_blank" rel="noopener noreferrer">See If You Qualify</a>
+            </div>
+
+            <div class="info-box">
+                <h4>⚠️ Important Information</h4>
+                <ul>
+                    <li>CheckDraw is not a lender - we are a connection platform only</li>
+                    <li>No guarantee you will receive a loan or be approved</li>
+                    <li>Interest rates and terms are determined by individual lenders, not CheckDraw</li>
+                    <li>Lenders may perform credit checks on your credit history</li>
+                    <li>Service is not available in all U.S. states</li>
+                    <li>You have the right to decline any offer at any time</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Find Your Loan?</h2>
+            <p>Start your journey to connect with trusted lenders today. It only takes a few minutes!</p>
+            <a href="https://pmcloud1.com/c/l/5" class="cta-button" target="_blank" rel="noopener noreferrer">Apply Now</a>
+        </div>
+    </section>
+
+    <section class="disclaimer">
+        <div class="container">
+            <h4>📋 Important Disclosure & Disclaimer</h4>
+            <p><strong>Our Role:</strong> This website is operated by an independent affiliate marketing partner. We serve only as a connector, introducing you to CheckDraw's services. We are not CheckDraw, not a lender, do not provide financial advisory services, and do not participate in any lending decisions.</p>
+            
+            <p><strong>Your Responsibility:</strong> All financial decisions are your responsibility. Always:</p>
+            <ul>
+                <li>Carefully read all terms and conditions before signing any agreement</li>
+                <li>Compare multiple options from different lenders</li>
+                <li>Understand interest rates, fees, and periodic payment obligations</li>
+                <li>Only borrow what you can afford to repay</li>
+                <li>Consult with financial professionals if needed</li>
+            </ul>
+
+            <p><strong>Limitation of Liability:</strong> We are not responsible for:</p>
+            <ul>
+                <li>Lender decisions to approve or deny loan applications</li>
+                <li>Terms, interest rates, or fees applied by lenders</li>
+                <li>Any disputes, damages, or issues arising from your relationship with lenders</li>
+                <li>The accuracy or completeness of information from CheckDraw or lenders</li>
+                <li>Your use of CheckDraw services and consequences of your financial decisions</li>
+            </ul>
+
+            <p><strong>Affiliate Compensation:</strong> We may receive a commission when you use CheckDraw services through our links. This does not increase your costs and does not affect the objectivity of the information provided.</p>
+
+            <p><strong>Information Only:</strong> Content on this page is for informational and educational purposes only. It should not be considered financial, legal, or professional advice. Always conduct your own research and make decisions based on your personal circumstances.</p>
+
+            <p style="margin-top: 1.5rem;"><strong>Contact CheckDraw:</strong> For any questions about CheckDraw's services, terms, or policies, please contact them directly at <a href="mailto:contact@checkdraw.com">contact@checkdraw.com</a> or visit <a href="https://checkdraw.com/" target="_blank" rel="noopener noreferrer">https://checkdraw.com/</a></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Independent Affiliate Partner - Not officially affiliated with CheckDraw.</p>
+            <p>For official information, please visit <a href="https://checkdraw.com/" target="_blank" rel="noopener noreferrer">CheckDraw.com</a></p>
+        </div>
+    </footer>
+</body>
+</html>
